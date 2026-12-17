@@ -1,6 +1,6 @@
 # Traductor de reuniones
 
-> *Installable web app that transcribes a meeting live, translates it on the fly and produces Markdown minutes ready to summarise with AI. No accounts, no API keys, no audio stored.*
+> *Aplicación web instalable que transcribe una reunión en directo, la traduce al momento y genera un acta en Markdown lista para resumir con IA. Sin cuentas, sin claves de API y sin guardar audio.*
 
 ![Demostración: transcripción y traducción en directo](docs/demo.gif)
 
@@ -44,7 +44,7 @@ Demostración con una reunión inventada y participantes de ejemplo. Para grabar
 
 ## Tecnologías
 
-- **Aplicación web instalable:** HTML, CSS y JavaScript sin frameworks, con manifest y service worker.
+- **Aplicación web instalable:** HTML, CSS y JavaScript sin marcos de trabajo, con manifiesto web y service worker.
 - **Reconocimiento de voz:** Web Speech API.
 - **Traducción:** Translator API de Chrome, que traduce en el equipo; en Android, Transformers.js con modelos Opus-MT.
 - **Otras APIs del navegador:** Wake Lock API, para que la pantalla no se apague, y almacenamiento local.
