@@ -16,7 +16,7 @@ Código privado; este repositorio es un escaparate.
 
 ## Vídeo
 
-[▶ Ver la demostración completa (56 s, MP4)](docs/video/traductor-reuniones.mp4)
+[▶ Ver la demostración completa (56 s)](https://ivanmm-profesional.github.io/traductor-reuniones/docs/video/traductor-reuniones.mp4) · [MP4 en el repositorio](docs/video/traductor-reuniones.mp4)
 
 ## Capturas
 
